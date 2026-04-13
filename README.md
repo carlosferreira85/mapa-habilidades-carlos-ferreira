@@ -1,4 +1,4 @@
-# Mapa de Habilidades — Carlos A. S. Ferreira
+# Mapa de Habilidades — Carlos Ferreira
 
 **Resumo**  
 Mapa de Habilidades com inventário pessoal, análise de mercado e caminhos de monetização focados em Sistemas de Gestão da Qualidade, melhoria de processos e automações. Inclui templates e exemplos de integração com Zapier, Power Automate e Loveble, além de referência aos três apps publicados no portfólio.
